@@ -1,0 +1,5 @@
+PREFIX ex: <http://example.org/people#>
+VERSION "1.9"
+
+<http://example.org/msg>
+        <http://example.org/text>  "שלום"@he--rtl .
